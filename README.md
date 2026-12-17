@@ -31,7 +31,7 @@
   </table>
 </div>
 
-### $$\sf Frontend \space & \space Mobile$$
+### $$\sf Frontend \space and \space Mobile$$
 
 <div align="center">
   <table>
@@ -73,7 +73,7 @@
   </table>
 </div>
 
-### $$\sf Databases \space & \space Search$$
+### $$\sf Databases \space and \space Search$$
 
 <div align="center">
   <table>
@@ -96,7 +96,7 @@
   </table>
 </div>
 
-### $$\sf APIs \space & \space Messaging$$
+### $$\sf APIs \space and \space Messaging$$
 
 <div align="center">
   <table>
@@ -115,7 +115,7 @@
   </table>
 </div>
 
-### $$\sf Cloud \space & \space Infrastructure$$
+### $$\sf Cloud \space and \space Infrastructure$$
 
 <div align="center">
   <table>
@@ -136,7 +136,7 @@
   </table>
 </div>
 
-### $$\sf Tools \space & \space Operating \space Systems$$
+### $$\sf Tools \space and \space Operating \space Systems$$
 
 <div align="center">
   <table>
