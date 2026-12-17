@@ -1,119 +1,162 @@
-# $${\color{silver}  { I \space know \space nothing \space except \space the \space fact \space of \space my \space ignorance !} } $$
+# $${\color{silver}  { I \space know \space nothing \space except \space the \space fact \space of \space my \space ignorance !} }$$
 
 <p align="center">
   <img src="https://64.media.tumblr.com/9a0b871fb2167a4cb290378340ca0fcf/c6d1989e69679318-a2/s400x600/d0b9e100cff357afd107ce9c2e62c28fa7e8b055.gif">
 </p>
 
-## $${{\color{orange} {About} \space {Me}}}$$ 
-
-➡️ 
-
----
-
-
 ## $${{\color{#1991D7}{Tech \space Tools}}}$$
 
 ### $$\sf Programming \space Languages$$
 
-<div align="center" >
+<div align="center">
   <table>
     <tr>
-      <th><a href="https://devdocs.io/typescript/"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/1200px-Typescript_logo_2020.svg.png" height="80"></th>
-      <th><a href="https://devdocs.io/javascript/"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png?20120221235433" height="80"></th>
-      <th><a href="https://go.dev/"/>
-        <img src="https://golang.ch/wp-content/uploads/2022/07/7j744r8g12roh11zgqpc-768x927.png" height="70">
-      </th>
-      <th><a href="https://www.python.org/"/>
-        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fbrandslogos.com%2Fwp-content%2Fuploads%2Fimages%2Flarge%2Fpython-logo.png&f=1&nofb=1&ipt=39cc16672c40162840da8dcd1c88800a75202c6cc67ab02865b303be27d85d58&ipo=images" 
-          height="80"></th>
-      <th><a href="https://dev.java/learn/"/><img src="https://www.svgrepo.com/show/184143/java.svg" height="80"></th>
+      <th><a href="https://www.typescriptlang.org/docs/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" height="60"></a></th>
+      <th><a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="60"></a></th>
+      <th><a href="https://go.dev/doc/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" height="60"></a></th>
+      <th><a href="https://docs.python.org/3/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="60"></a></th>
+      <th><a href="https://dart.dev/guides"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" height="60"></a></th>
+      <th><a href="https://dev.java/learn/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" height="60"></a></th>
+      <th><a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" height="60"></a></th>
     </tr>
     <tr>
-      <td><a href="https://devdocs.io/typescript/"/>Docs</a></td>
-      <td><a href="https://devdocs.io/javascript/"/>Docs</a></td>
-      <td><a href="https://go.dev/"/>Docs</a></td>
-      <td><a href="https://www.python.org/"/>Docs</a></td>
-      <td><a href="https://dev.java/learn/"/>Docs</a></td>
+      <td align="center"><a href="https://www.typescriptlang.org/docs/">TypeScript</a></td>
+      <td align="center"><a href="https://developer.mozilla.org/docs/Web/JavaScript">JavaScript</a></td>
+      <td align="center"><a href="https://go.dev/doc/">Go</a></td>
+      <td align="center"><a href="https://docs.python.org/3/">Python</a></td>
+      <td align="center"><a href="https://dart.dev/guides">Dart</a></td>
+      <td align="center"><a href="https://dev.java/learn/">Java</a></td>
+      <td align="center"><a href="https://learn.microsoft.com/dotnet/csharp/">C#</a></td>
     </tr>
   </table>
 </div>
 
-### $$\sf Frontend$$
+### $$\sf Frontend \space & \space Mobile$$
 
 <div align="center">
   <table>
     <tr>
-      <th><a href="https://nextjs.org/"><img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" height="70"></th>
-      <th><a href="https://react.dev/learn"><img src="https://1.bp.blogspot.com/-Nrp96mP5po4/X06uPUMN0rI/AAAAAAAAIHc/4DtHsbQ6NV884IYgWUlaZvPS3xcQM7ymACLcBGAsYHQ/s512/reactjs%2Blogo.png" height="70">
-      <th><a href="https://vuejs.org/">
-        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flogospng.org%2Fdownload%2Fvue.js%2Fvue-js-4096.png&f=1&nofb=1&ipt=70648c77d097833955240cf30342002d2113f50951fc92c9a9794467ad45699b&ipo=images" height="70">
-      <th><a href="https://en.wikipedia.org/wiki/HTML">
-        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flogos-download.com%2Fwp-content%2Fuploads%2F2017%2F07%2FHTML5_badge.png&f=1&nofb=1&ipt=e7bfba96ae51899026821e78b9e52a36f6477843784eede12df32f7697614170&ipo=images" height="70">
-      <th><a href="https://en.wikipedia.org/wiki/CSS">
-        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flogospng.org%2Fdownload%2Fcss-3%2Flogo-css-3-2048.png&f=1&nofb=1&ipt=6c36de23f8d3f57af8485b6ef5a6767cf3bb4f15cea952883e2903de2410eda1&ipo=images" height="70">
+      <th><a href="https://react.dev/learn"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" height="60"></a></th>
+      <th><a href="https://vuejs.org/guide/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" height="60"></a></th>
+      <th><a href="https://svelte.dev/docs"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg" alt="Svelte" height="60"></a></th>
+      <th><a href="https://angular.dev/overview"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" height="60"></a></th>
+      <th><a href="https://docs.flutter.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" height="60"></a></th>
     </tr>
     <tr>
-      <td><a href="https://nextjs.org/">Docs</a></td>
-      <td><a href="https://react.dev/learn">Docs</a></td>
-      <td><a href="https://vuejs.org/">Docs</a></td>
-      <td><a href="https://en.wikipedia.org/wiki/HTML">Docs</a></td>
-      <td><a href="https://en.wikipedia.org/wiki/CSS">Docs</a></td>
+      <td align="center"><a href="https://react.dev/learn">React</a></td>
+      <td align="center"><a href="https://vuejs.org/guide/">Vue.js</a></td>
+      <td align="center"><a href="https://svelte.dev/docs">Svelte</a></td>
+      <td align="center"><a href="https://angular.dev/overview">Angular</a></td>
+      <td align="center"><a href="https://docs.flutter.dev/">Flutter</a></td>
     </tr>
   </table>
 </div>
-
 
 ### $$\sf Backend$$
 
 <div align="center">
   <table>
     <tr>
-      <th><a href="https://nodejs.org/en"/>
-        <img src="https://www.mindrops.com/images/nodejs-image.png" height="70">
-      </th>
-      <th><a href="https://expressjs.com/"/>
-        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fajeetchaulagain.com%2Fstatic%2F7cb4af597964b0911fe71cb2f8148d64%2F87351%2Fexpress-js.png&f=1&nofb=1&ipt=51a88425a825878bb88a21707236028fcd3843e15d224085fe89c46772e16a8e&ipo=images" height="70">
-      </th>
-      <th><a href="https://docs.nestjs.com"/>
-        <img src="https://freepngimg.com/icon/download/search/6652-nest-js.png" height="70">
-      </th>
-      <th><a href="https://go.dev/"/>
-        <img src="https://golang.ch/wp-content/uploads/2022/07/7j744r8g12roh11zgqpc-768x927.png" height="70">
-      </th>
-      <th><a href="https://flask.palletsprojects.com/en/stable/"/>
-        <img src="https://www.clipartkey.com/mpngs/m/145-1450071_flask-python-logo-transparent.png" height="70">
-      </th>
-      <th><a href="https://spring.io/"/>
-        <img src="https://i.imgur.com/FDeevm9.png" height="70">
-      </th>
+      <th><a href="https://nodejs.org/en/docs"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" height="60"></a></th>
+      <th><a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" height="60"></a></th>
+      <th><a href="https://flask.palletsprojects.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" height="60"></a></th>
+      <th><a href="https://spring.io/projects/spring-boot"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" height="60"></a></th>
+      <th><a href="https://learn.microsoft.com/dotnet/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" height="60"></a></th>
     </tr>
     <tr>
-      <td><a href="https://nodejs.org/en">Docs</a></td>
-      <td><a href="https://expressjs.com/">Docs</a></td>
-      <td><a href="https://docs.nestjs.com">Docs</a></td>
-      <td><a href="https://go.dev/">Docs</a></td>
-      <td><a href="https://flask.palletsprojects.com/en/stable/">Docs</a></td>
-      <td><a href="https://spring.io/">Docs</a></td>
+      <td align="center"><a href="https://nodejs.org/en/docs">Node.js</a></td>
+      <td align="center"><a href="https://expressjs.com/">Express.js</a></td>
+      <td align="center"><a href="https://flask.palletsprojects.com/">Flask</a></td>
+      <td align="center"><a href="https://spring.io/projects/spring-boot">Spring Boot</a></td>
+      <td align="center"><a href="https://learn.microsoft.com/dotnet/">.NET</a></td>
     </tr>
   </table>
 </div>
 
-### $$\sf Databases$$
+### $$\sf Databases \space & \space Search$$
 
 <div align="center">
   <table>
     <tr>
-      <th><a href="https://www.postgresql.org/docs/"><img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/postgresql_src_logo_icon_170834.png" height="70"></th>
-      <th><a href="https://www.mongodb.com/docs/"><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/mongodb_original_logo_icon_146424.png" height="70"></th>
-      <th><a href="https://www.sqlite.org/">
-        <img src="https://cdn.pixabay.com/photo/2013/09/18/12/13/database-183453_1280.png" height="70"></th>
-      <th><a href="https://learn.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver16"><img src="https://compassconsult.com/wp-content/uploads/2016/01/SQL-Server-logo.png" height="65"></th>
+      <th><a href="https://www.postgresql.org/docs/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="60"></a></th>
+      <th><a href="https://www.sqlite.org/docs.html"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" height="60"></a></th>
+      <th><a href="https://dev.mysql.com/doc/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" height="60"></a></th>
+      <th><a href="https://www.mongodb.com/docs/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="60"></a></th>
+      <th><a href="https://www.elastic.co/docs"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch" height="60"></a></th>
+      <th><a href="https://docs.influxdata.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/influxdb/influxdb-original.svg" alt="InfluxDB" height="60"></a></th>
     </tr>
     <tr>
-      <td><a href="https://www.postgresql.org/docs/">Docs</a></td>
-      <td><a href="https://www.mongodb.com/docs/">Docs</a></td>
-      <td><a href="https://www.sqlite.org/">Docs</a></td>
-      <td><a href="https://learn.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver16">Docs</a></td>
+      <td align="center"><a href="https://www.postgresql.org/docs/">PostgreSQL</a></td>
+      <td align="center"><a href="https://www.sqlite.org/docs.html">SQLite</a></td>
+      <td align="center"><a href="https://dev.mysql.com/doc/">MySQL</a></td>
+      <td align="center"><a href="https://www.mongodb.com/docs/">MongoDB</a></td>
+      <td align="center"><a href="https://www.elastic.co/docs">Elasticsearch</a></td>
+      <td align="center"><a href="https://docs.influxdata.com/">InfluxDB</a></td>
+    </tr>
+  </table>
+</div>
+
+### $$\sf APIs \space & \space Messaging$$
+
+<div align="center">
+  <table>
+    <tr>
+      <th><a href="https://restfulapi.net/"><img src="https://img.shields.io/badge/REST-005571?style=for-the-badge" alt="REST" height="34"></a></th>
+      <th><a href="https://graphql.org/learn/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" height="60"></a></th>
+      <th><a href="https://developer.mozilla.org/docs/Web/API/WebSockets_API"><img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge" alt="WebSockets" height="34"></a></th>
+      <th><a href="https://www.rabbitmq.com/docs"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" height="60"></a></th>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://restfulapi.net/">REST</a></td>
+      <td align="center"><a href="https://graphql.org/learn/">GraphQL</a></td>
+      <td align="center"><a href="https://developer.mozilla.org/docs/Web/API/WebSockets_API">WebSockets</a></td>
+      <td align="center"><a href="https://www.rabbitmq.com/docs">RabbitMQ</a></td>
+    </tr>
+  </table>
+</div>
+
+### $$\sf Cloud \space & \space Infrastructure$$
+
+<div align="center">
+  <table>
+    <tr>
+      <th><a href="https://docs.aws.amazon.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" height="60"></a></th>
+      <th><a href="https://learn.microsoft.com/azure/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" height="60"></a></th>
+      <th><a href="https://docs.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" height="60"></a></th>
+      <th><a href="https://kubernetes.io/docs/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" height="60"></a></th>
+      <th><a href="https://docs.github.com/actions"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="CI/CD" height="60"></a></th>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://docs.aws.amazon.com/">AWS</a></td>
+      <td align="center"><a href="https://learn.microsoft.com/azure/">Azure</a></td>
+      <td align="center"><a href="https://docs.docker.com/">Docker</a></td>
+      <td align="center"><a href="https://kubernetes.io/docs/">Kubernetes</a></td>
+      <td align="center"><a href="https://docs.github.com/actions">CI/CD</a></td>
+    </tr>
+  </table>
+</div>
+
+### $$\sf Tools \space & \space Operating \space Systems$$
+
+<div align="center">
+  <table>
+    <tr>
+      <th><a href="https://git-scm.com/doc"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" height="60"></a></th>
+      <th><a href="https://docs.github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" height="60"></a></th>
+      <th><a href="https://docs.gitlab.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" height="60"></a></th>
+      <th><a href="https://support.atlassian.com/bitbucket-cloud/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bitbucket/bitbucket-original.svg" alt="Bitbucket" height="60"></a></th>
+      <th><a href="https://www.kernel.org/doc/html/latest/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" height="60"></a></th>
+      <th><a href="https://learn.microsoft.com/windows/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows11/windows11-original.svg" alt="Windows" height="60"></a></th>
+      <th><a href="https://support.apple.com/macos"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apple/apple-original.svg" alt="macOS" height="60"></a></th>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://git-scm.com/doc">Git</a></td>
+      <td align="center"><a href="https://docs.github.com/">GitHub</a></td>
+      <td align="center"><a href="https://docs.gitlab.com/">GitLab</a></td>
+      <td align="center"><a href="https://support.atlassian.com/bitbucket-cloud/">Bitbucket</a></td>
+      <td align="center"><a href="https://www.kernel.org/doc/html/latest/">Linux</a></td>
+      <td align="center"><a href="https://learn.microsoft.com/windows/">Windows</a></td>
+      <td align="center"><a href="https://support.apple.com/macos">macOS</a></td>
     </tr>
   </table>
 </div>
